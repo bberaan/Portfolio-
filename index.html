@@ -70,6 +70,10 @@ h2{margin:0}
 .col:nth-child(even){animation-direction:reverse;animation-duration:85s}
 .col img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
 @keyframes drift{to{transform:translateY(-50%)}}
+.col{display:flex;flex-direction:column;gap:14px;animation:drift 70s linear infinite}
+.col:nth-child(even){animation-direction:reverse;animation-duration:85s}
+.col img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+@keyframes drift{to{transform:translateY(-50%)}}
 .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(23,15,10,.55) 0%,rgba(23,15,10,.86) 70%)}
 .hero .wrap{position:relative;z-index:2}
 .eyebrow{font:600 13px/1.4 Montserrat,sans-serif;color:#e8d9c2;margin:0 0 18px}
