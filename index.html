@@ -65,7 +65,7 @@ h2{margin:0}
 
 /* hero */
 .hero{background:#1e1510;color:#fff;overflow:hidden;text-align:center;align-items:center}
-.wall{position:absolute;inset:-10% -5%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;transform:rotate(-6deg);opacity:.55}
+.wall{position:absolute;inset:-10% -5%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;transform:rotate(-6deg);opacity:.85}
 .col{display:flex;flex-direction:column;gap:14px;animation:drift 70s linear infinite}
 .col:nth-child(even){animation-direction:reverse;animation-duration:85s}
 .col img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
@@ -74,8 +74,8 @@ h2{margin:0}
 .col:nth-child(even){animation-direction:reverse;animation-duration:85s}
 .col img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
 @keyframes drift{to{transform:translateY(-50%)}}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(23,15,10,.55) 0%,rgba(23,15,10,.86) 70%)}
-.hero .wrap{position:relative;z-index:2}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(23,15,10,.42) 0%,rgba(23,15,10,.62) 75%)}
+.hero .wrap{position:relative;z-index:2;text-shadow:0 2px 18px rgba(0,0,0,.55)}
 .eyebrow{font:600 13px/1.4 Montserrat,sans-serif;color:#e8d9c2;margin:0 0 18px}
 .hero h1{margin:0;font:900 clamp(44px,9vw,128px)/.92 Montserrat,sans-serif;letter-spacing:-.03em;text-wrap:balance}
 .hero .script{font-size:clamp(44px,6vw,84px);color:#f0dcc0;margin:.25em 0 .15em}
@@ -286,7 +286,6 @@ footer{font-size:13.5px;color:var(--soft);margin-top:auto;padding-top:20px}
       <a class="btn fill" href="#housing" data-fr="Voir mon travail">See my work</a>
       <a class="btn line" href="#contact" data-fr="Collaborons">Let’s collaborate</a>
     </div>
-    <div class="gear"><span>Canon EOS R6</span><span>DJI Mini 5 Pro</span><span>iPhone 16 Pro Max</span><span>DJI Osmo Action 6</span><span>Insta360 X4</span><span>Ray-Ban Meta</span></div>
   </div>
   <a class="cue" href="#about"><i></i><span data-fr="Défiler">Scroll</span></a>
 </section>
